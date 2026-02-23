@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POPOLO Coffee - Kedai Kopi Hits di Bogor</title>
+    <meta name="description" content="POPOLO Coffee Bogor - Kedai kopi kekinian dengan 3,774 ulasan Google. Kopi premium, suasana aesthetic, wajib dikunjungi!">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #1a1a1a;
+            --accent: #e8d5b7;
+            --gold: #c9a66b;
+            --light: #faf8f5;
+            --white: #ffffff;
+        }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: var(--primary); background: var(--light); }
+        
+        header { background: var(--white); padding: 1rem 2rem; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+        .logo span { color: var(--gold); }
+        nav ul { display: flex; list-style: none; gap: 2rem; }
+        nav a { color: var(--primary); text-decoration: none; font-weight: 500; }
+        
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200') center/cover; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 2rem; margin-top: 60px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.9; }
+        .rating-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: white; color: var(--primary); padding: 0.8rem 1.5rem; border-radius: 50px; font-weight: bold; }
+        
+        .section { padding: 5rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: var(--primary); }
+        
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .menu-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: transform 0.3s; }
+        .menu-card:hover { transform: translateY(-5px); }
+        .menu-img { height: 150px; background: linear-gradient(135deg, var(--primary), #333); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; }
+        .menu-content { padding: 1.5rem; }
+        .menu-content h3 { margin-bottom: 0.5rem; }
+        .menu-content p { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+        .price { font-size: 1.2rem; font-weight: bold; color: var(--gold); }
+        
+        .info-card { background: white; border-radius: 20px; padding: 2rem; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .info-item { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+        .info-icon { width: 50px; height: 50px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+        
+        .cta { background: var(--primary); color: white; padding: 4rem 2rem; text-align: center; }
+        .cta h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .btn { display: inline-block; padding: 1rem 2rem; background: var(--gold); color: var(--primary); text-decoration: none; border-radius: 50px; font-weight: bold; margin: 0.5rem; }
+        .btn-outline { background: transparent; border: 2px solid white; color: white; }
+        
+        footer { background: var(--primary); color: white; padding: 2rem; text-align: center; opacity: 0.8; }
+        
+        @media (max-width: 768px) {
+            nav ul { display: none; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">☕ POPOLO <span>Coffee</span></div>
+            <ul>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#location">Lokasi</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <div>
+            <h1>POPOLO Coffee</h1>
+            <p>Kedai Kopi Kekinian Hits di Bogor</p>
+            <div class="rating-badge">⭐⭐⭐⭐⭐ 4.6 (3,774 ulasan)</div>
+        </div>
+    </section>
+    
+    <section class="section" id="about">
+        <h2 class="section-title">Tentang POPOLO</h2>
+        <div class="info-card">
+            <p style="margin-bottom: 2rem; font-size: 1.1rem; line-height: 1.8;">POPOLO Coffee adalah kedai kopi kekinian yang terletak di pusat kota Bogor. Dengan suasana aesthetic dan kopi berkualitas, POPOLO menjadi tempat favorit anak muda Bogor untuk hangout.</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1.5rem;">
+                <div style="text-align: center; padding: 1rem;">
+                    <div style="font-size: 2rem; font-weight: bold; color: var(--gold);">3,774+</div>
+                    <div>Ulasan</div>
+                </div>
+                <div style="text-align: center; padding: 1rem;">
+                    <div style="font-size: 2rem; font-weight: bold; color: var(--gold);">4.6</div>
+                    <div>Rating</div>
+                </div>
+                <div style="text-align: center; padding: 1rem;">
+                    <div style="font-size: 2rem; font-weight: bold; color: var(--gold);">25-50K</div>
+                    <div>Harga</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section" id="menu">
+        <h2 class="section-title">Menu Favorit</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-img">☕</div>
+                <div class="menu-content">
+                    <h3>Americano</h3>
+                    <p>Kopi hitam klasik dengan rasa bold</p>
+                    <div class="price">Rp 25.000</div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">🧋</div>
+                <div class="menu-content">
+                    <h3>Milk Tea</h3>
+                    <p>Thai tea creamy yang menyegarkan</p>
+                    <div class="price">Rp 28.000</div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">🍵</div>
+                <div class="menu-content">
+                    <h3>Matcha Latte</h3>
+                    <p>Matcha premium dengan susu lembut</p>
+                    <div class="price">Rp 32.000</div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">🥐</div>
+                <div class="menu-content">
+                    <h3>Croissant</h3>
+                    <p>Pastry renyah untuk teman kopi</p>
+                    <div class="price">Rp 22.000</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section" id="location">
+        <h2 class="section-title">Lokasi Kami</h2>
+        <div class="info-card">
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div>
+                    <h4>Alamat</h4>
+                    <p>Jl. Loader No.9, Baranangsiang, Kec. Bogor Tim., Kota Bogor, Jawa Barat 16143</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div>
+                    <h4>Kontak</h4>
+                    <p>(0251) 7545475</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon">🕐</div>
+                <div>
+                    <h4>Jam Buka</h4>
+                    <p>Buka setiap hari</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="cta">
+        <h2>Kangen Kopi Enak?</h2>
+        <p>Kunjangi POPOLO Coffee sekarang!</p>
+        <a href="tel:02517545475" class="btn">📞 Hubungi</a>
+        <a href="https://instagram.com/popolocoffee" class="btn btn-outline" target="_blank">Instagram</a>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 POPOLO Coffee Bogor. All rights reserved.</p>
+    </footer>
+</body>
+</html>
